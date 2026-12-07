@@ -730,7 +730,6 @@ vendor/etc/sensors/config/pakala_mtp_lsm6dso_0.json
 vendor/etc/sensors/config/pakala_mtp_lsm6dso_1.json
 vendor/etc/sensors/config/pakala_mtp_mmc56x3x_0.json
 vendor/etc/sensors/config/pakala_power_0.json
-vendor/etc/sensors/config/pakala_qmc6308_0.json
 vendor/etc/sensors/config/pakala_qrd_default_sensors.json
 vendor/etc/sensors/config/pakala_qrd_icm4x6xx_0.json
 vendor/etc/sensors/config/pakala_qrd_mmc56x3x_0.json
