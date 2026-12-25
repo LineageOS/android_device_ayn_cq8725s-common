@@ -623,3 +623,6 @@ subsystem mem_buf_vm
 
 # Battery
 /sys/class/qcom-battery  charging_enabled  0660  system  system
+
+# Touchscreen
+/sys/devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a90000.i2c/i2c-3/3-0038 fts_gesture_mode 0600    system  system
