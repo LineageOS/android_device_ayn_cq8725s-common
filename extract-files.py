@@ -54,7 +54,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/perf/perfconfigstore.xml': blob_fixup()
         .regex_replace(r'(Name="vendor\.debug\.enable\.memperfd"\s+Value=")true"', r'\1false"'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace('sensors.qsh.so', 'sensors.ayn.so'),
+        .regex_replace('sensors.qsh.so', 'sensors.handheld.so'),
     (
         'vendor/lib64/libVoiceSdk.so',
         'vendor/lib64/libcapiv2uvvendor.so',
